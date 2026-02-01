@@ -55,7 +55,7 @@
 		"ajv-formats": "^2.1.1",
 		"commander": "^12.0.0",
 		"cspell-lib": "^9.0.1",
-		"esbuild": "^0.20.1",
+		"esbuild": "^0.25.0",
 		"eslint": "^9.19.0",
 		"handlebars": "^4.7.8",
 		"http-server": "^14.1.1",
@@ -69,7 +69,7 @@
 		"simple-git": "^3.22.0",
 		"stylelint": "^16.2.1",
 		"stylelint-config-standard-scss": "^13.0.0",
-		"workbox-cli": "^7.1.0"
+		"workbox-cli": "^7.4.0"
 	},
 	"bugs": {
 		"url": "https://github.com/5etools-mirror-3/5etools-src/issues"
